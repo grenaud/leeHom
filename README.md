@@ -1,5 +1,13 @@
 # leeHom: Bayesian reconstruction of ancient DNA fragments
 
+[![GitHub release](https://img.shields.io/github/v/release/grenaud/leeHom)](https://github.com/grenaud/leeHom/releases/latest)
+[![install with bioconda](https://img.shields.io/conda/vn/bioconda/leehom.svg?label=bioconda&color=brightgreen)](https://bioconda.github.io/recipes/leehom/README.html)
+[![Bioconda downloads](https://img.shields.io/conda/dn/bioconda/leehom.svg?label=bioconda%20downloads)](https://anaconda.org/bioconda/leehom)
+[![Ubuntu PPA](https://img.shields.io/badge/Ubuntu%20PPA-grenaud%2Fleehom-E95420.svg?logo=ubuntu&logoColor=white)](https://launchpad.net/~grenaud/+archive/ubuntu/leehom)
+[![nf-core module](https://img.shields.io/badge/nf--core-module-24B064.svg)](https://nf-co.re/modules/leehom)
+[![License](https://img.shields.io/github/license/grenaud/leeHom)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.1093%2Fnar%2Fgku699-blue.svg)](https://doi.org/10.1093/nar/gku699)
+
 QUESTIONS: gabriel [dot] reno [ at sign ] gmail.com
 
 ## About
@@ -7,7 +15,28 @@ leeHom trims adapters and merges overlapping paired-end reads with a single, ful
 
 The one aspect in which that study ranked leeHom behind was run time. This version computes exactly the same likelihoods, bit for bit, but it is vectorized (AVX2), multi-threaded (with the output in the order of the input) and reads and writes BAM through htslib, so it is faster, up to 6.5 times in our tests (see [Running faster](#running-faster)).
 
-Please cite: Renaud G, Stenzel U, Kelso J. leeHom: adaptor trimming and merging for Illumina sequencing reads. *Nucleic Acids Research* 2014, [doi:10.1093/nar/gku699](https://doi.org/10.1093/nar/gku699).
+## How to cite
+
+If you use leeHom in your work, please cite:
+
+> Renaud G, Stenzel U, Kelso J. leeHom: adaptor trimming and merging for Illumina sequencing reads. *Nucleic Acids Research* 2014;42(18):e141. [doi:10.1093/nar/gku699](https://doi.org/10.1093/nar/gku699)
+
+BibTeX:
+
+```bibtex
+@article{Renaud2014leeHom,
+  author    = {Renaud, Gabriel and Stenzel, Udo and Kelso, Janet},
+  title     = {{{leeHom}: adaptor trimming and merging for {Illumina} sequencing reads}},
+  journal   = {Nucleic Acids Research},
+  year      = {2014},
+  volume    = {42},
+  number    = {18},
+  pages     = {e141},
+  publisher = {Oxford University Press},
+  doi       = {10.1093/nar/gku699},
+  url       = {https://doi.org/10.1093/nar/gku699}
+}
+```
 
 
 ## Downloading:
