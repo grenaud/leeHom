@@ -41,7 +41,7 @@ BibTeX:
 
 ## Installing a package
 
-On Ubuntu 24.04 LTS (noble), install leeHom from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/leehom):
+On Ubuntu 24.04 LTS (noble) and 26.04 (resolute), install leeHom from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/leehom):
 
     sudo add-apt-repository ppa:grenaud/leehom
     sudo apt update
