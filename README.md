@@ -39,6 +39,20 @@ BibTeX:
 ```
 
 
+## Installing a package
+
+On Ubuntu 24.04 LTS (noble), install leeHom from the author's [Launchpad PPA](https://launchpad.net/~grenaud/+archive/ubuntu/leehom):
+
+    sudo add-apt-repository ppa:grenaud/leehom
+    sudo apt update
+    sudo apt install leehom
+
+On any Linux or macOS system with [Bioconda](https://bioconda.github.io/) set up:
+
+    conda install -c bioconda leehom
+
+To build leeHom from source, continue below.
+
 ## Downloading:
 Go to https://github.com/grenaud/leeHom and do one of the following:
 
